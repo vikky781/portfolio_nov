@@ -12,9 +12,6 @@ import { MagneticButton } from "./magnetic-button";
 export function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center px-6 overflow-hidden">
-      {/* Minecraft & Terminal Floating Elements */}
-      <MinecraftTerminalNodes />
-
       <motion.div
         variants={staggerContainer}
         initial="hidden"
