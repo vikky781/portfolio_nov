@@ -8,7 +8,6 @@ import { Space_Grotesk } from "next/font/google";
 const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], weight: ["700"] });
 import { ScrambleText } from "./scramble-text";
 import { MagneticButton } from "./magnetic-button";
-import { MinecraftTerminalNodes } from "./minecraft-terminal-nodes";
 
 export function Hero() {
   return (
