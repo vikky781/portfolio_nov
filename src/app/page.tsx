@@ -1,29 +1,24 @@
-import { Navbar } from "@/components/navbar";
+import { Achievements } from "@/components/achievements";
+import { Footer } from "@/components/footer";
 import { Hero } from "@/components/hero";
-import { About } from "@/components/about";
+import { Navbar } from "@/components/navbar";
+import { OpenSource } from "@/components/open-source";
 import { Projects } from "@/components/projects";
 import { TechStack } from "@/components/tech-stack";
-import { Achievements } from "@/components/achievements";
-import { EngineeringLogs } from "@/components/engineering-logs";
-import { OpenSource } from "@/components/open-source";
-import { Experience } from "@/components/experience";
-import { Contact } from "@/components/contact";
-import { Footer } from "@/components/footer";
 
 export default function Home() {
   return (
     <>
+      <a className="skip-link" href="#main-content">
+        Skip to content
+      </a>
       <Navbar />
-      <main>
+      <main id="main-content">
         <Hero />
-        <About />
         <Projects />
-        <TechStack />
-        <Achievements />
-        <EngineeringLogs />
         <OpenSource />
-        <Experience />
-        <Contact />
+        <Achievements />
+        <TechStack />
       </main>
       <Footer />
     </>

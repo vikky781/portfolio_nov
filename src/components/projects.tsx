@@ -1,30 +1,21 @@
-"use client";
-
-import { motion } from "framer-motion";
 import { projects } from "@/lib/data";
-import { fadeUp, staggerContainer, viewportConfig } from "@/lib/animations";
-import { SectionHeader } from "./section-header";
 import { ProjectCard } from "./project-card";
 
 export function Projects() {
-  return (
-    <section id="projects" className="py-16 px-6">
-      <div className="mx-auto max-w-6xl">
-        <SectionHeader label="02" title="Projects" />
+  const [featured, ...rest] = projects;
 
-        <motion.div
-          variants={staggerContainer}
-          initial="hidden"
-          whileInView="visible"
-          viewport={viewportConfig}
-          className="mt-16 space-y-6"
-        >
-          {projects.map((project, idx) => (
-            <motion.div key={project.id} variants={fadeUp}>
-              <ProjectCard project={project} index={idx} />
-            </motion.div>
-          ))}
-        </motion.div>
+  return (
+    <section className="content-section work-section page-shell" id="work" aria-labelledby="work-title">
+      <div className="section-heading">
+        <div>
+          <p className="eyebrow">Selected work</p>
+          <h2 id="work-title">Projects built around real problems.</h2>
+        </div>
+        <p className="section-aside">A mix of independent builds, competition projects, and practical experiments.</p>
+      </div>
+      <ProjectCard project={featured} featured />
+      <div className="project-grid">
+        {rest.map((project) => <ProjectCard key={project.title} project={project} />)}
       </div>
     </section>
   );

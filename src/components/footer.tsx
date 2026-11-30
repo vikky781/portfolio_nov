@@ -1,40 +1,20 @@
-"use client";
-
 import { personal } from "@/lib/data";
+import { ArrowUpRight } from "./icons";
 
 export function Footer() {
-  const year = new Date().getFullYear();
-
   return (
-    <footer className="border-t border-neutral-800/40 py-12 px-6">
-      <div className="mx-auto max-w-6xl flex flex-col sm:flex-row items-center justify-between gap-4">
-        <p className="text-xs text-neutral-600 font-mono">
-          © {year} {personal.name}
-        </p>
-        <div className="flex items-center gap-6">
-          <a
-            href={personal.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-xs text-neutral-600 hover:text-neutral-400 transition-colors font-mono"
-          >
-            GitHub
-          </a>
-          <a
-            href={personal.linkedin}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-xs text-neutral-600 hover:text-neutral-400 transition-colors font-mono"
-          >
-            LinkedIn
-          </a>
-          <a
-            href={`mailto:${personal.email}`}
-            className="text-xs text-neutral-600 hover:text-neutral-400 transition-colors font-mono"
-          >
-            Email
-          </a>
+    <footer className="site-footer">
+      <div className="page-shell footer-inner">
+        <div>
+          <p className="eyebrow">Have a project in mind?</p>
+          <h2>Let’s make something useful.</h2>
         </div>
+        <div className="footer-links">
+          <a href={`mailto:${personal.email}`}>Email <ArrowUpRight /></a>
+          <a href={personal.github} target="_blank" rel="noreferrer">GitHub <ArrowUpRight /></a>
+          <a href={personal.linkedin} target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight /></a>
+        </div>
+        <p className="footer-note">© {new Date().getFullYear()} Vikhyat Gupta</p>
       </div>
     </footer>
   );
