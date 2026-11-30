@@ -167,6 +167,11 @@ export const achievements = [
     label: "IdeaVerse ’26 online finals",
     detail: "AeroResolve · multi-agent travel recovery",
   },
+  {
+    value: "2×",
+    label: "Hackathon winner",
+    detail: "Winner at two hackathons",
+  },
 ];
 
 export const skills = [
