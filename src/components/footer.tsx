@@ -1,4 +1,4 @@
-import { personal } from "@/lib/data";
+import { gmailComposeUrl, personal } from "@/lib/data";
 import { ArrowUpRight } from "./icons";
 
 export function Footer() {
@@ -10,7 +10,7 @@ export function Footer() {
           <h2>Let’s make something useful.</h2>
         </div>
         <div className="footer-links">
-          <a href={`mailto:${personal.email}`}>Email <ArrowUpRight /></a>
+          <a href={gmailComposeUrl} target="_blank" rel="noopener noreferrer">Email <ArrowUpRight /></a>
           <a href={personal.github} target="_blank" rel="noreferrer">GitHub <ArrowUpRight /></a>
           <a href={personal.linkedin} target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight /></a>
         </div>

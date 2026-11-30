@@ -6,6 +6,8 @@ export const personal = {
   linkedin: "https://www.linkedin.com/in/vikhyat-gupta-iiits/",
 };
 
+export const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(personal.email)}`;
+
 export interface Project {
   title: string;
   category: string;

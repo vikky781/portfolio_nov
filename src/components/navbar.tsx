@@ -1,4 +1,4 @@
-import { personal } from "@/lib/data";
+import { gmailComposeUrl } from "@/lib/data";
 import { ArrowUpRight } from "./icons";
 
 const links = [
@@ -21,7 +21,7 @@ export function Navbar() {
             <a key={link.href} href={link.href}>{link.label}</a>
           ))}
         </nav>
-        <a className="header-contact" href={`mailto:${personal.email}`}>
+        <a className="header-contact" href={gmailComposeUrl} target="_blank" rel="noopener noreferrer">
           Say hello <ArrowUpRight />
         </a>
       </div>
