@@ -167,11 +167,6 @@ export const achievements = [
     label: "IdeaVerse ’26 online finals",
     detail: "AeroResolve · multi-agent travel recovery",
   },
-  {
-    value: "HackerRank Earn",
-    label: "Expert network invite",
-    detail: "Invited as a top performer at Orchestrate",
-  },
 ];
 
 export const skills = [
